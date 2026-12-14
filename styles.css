@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+.header {
+    background-color: #1e293b;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+.main-content {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.library-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.library-heading h2 {
+    font-size: 26px;
+}
+
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#new-book-btn {
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+}
+
+#new-book-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.book-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.book-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.book-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+    color: #1e293b;
+}
+
+.book-card p {
+    margin-bottom: 10px;
+    color: #475569;
+}
+
+.read-status {
+    font-weight: bold;
+}
+
+.read-status.read {
+    color: #16a34a;
+}
+
+.read-status.not-read {
+    color: #dc2626;
+}
+
+.book-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.toggle-read {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.remove-book {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.empty-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 10px;
+    color: #64748b;
+}
+
+#book-dialog {
+    width: 400px;
+    margin: auto;
+    padding: 25px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+#book-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#book-dialog h2 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input:not([type="checkbox"]) {
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+}
+
+.checkbox-group input {
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#add-book-btn {
+    background-color: #2563eb;
+    color: white;
+    flex: 1;
+}
+
+#cancel-btn {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    flex: 1;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
